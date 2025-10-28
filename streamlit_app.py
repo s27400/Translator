@@ -44,8 +44,8 @@ with st.echo():
     st.write("Echo")
 # możemy też to zrobić prościej używając echo - pokazujemy kod i równocześnie go wykonujemy
 
-df = pd.read_csv("DSP_4.csv", sep = ';')
-st.dataframe(df)
+#df = pd.read_csv("DSP_4.csv", sep = ';')
+#st.dataframe(df)
 # musimy tylko pamiętać o właściwym określeniu separatora (w tym wypadku to średnik)
 # masz problem z otworzeniem pliku? sprawdź w jakim katalogu pracujesz i dodaj tam plik (albo co bardziej korzystne - zmień katalog pracy)
 # os.getcwd() # pokaż bieżący katalog
@@ -86,3 +86,4 @@ st.write('🐞 Wpłyń na user experience, dodaj informacje o ładowaniu, sukces
 st.write('🐞 Na końcu umieść swój numer indeksu')
 st.write('🐞 Stwórz nowe repozytorium na GitHub, dodaj do niego swoją aplikację, plik z wymaganiami (requirements.txt)')
 st.write('🐞 Udostępnij stworzoną przez siebie aplikację (https://share.streamlit.io) a link prześlij do prowadzącego')
+
